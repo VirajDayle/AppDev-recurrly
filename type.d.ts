@@ -17,7 +17,7 @@ declare global {
     icon: ImageSourcePropType;
     name: string;
     plan?: string;
-    category?: string;
+    categeory?: string;
     paymentMethod?: string;
     status?: string;
     startDate?: string;
